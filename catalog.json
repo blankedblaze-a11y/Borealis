@@ -1,0 +1,15 @@
+{
+  "aurora": "Beta 8 v0.1.7-everest",
+  "patches": [
+    {
+      "id": "net",
+      "name": "Network + camera fixes",
+      "desc": "Big network sends work (Lighthouse needs this). New 2DS XL camera picture the right way up, brighter indoors. Shows +patched (wifi, cam) in About.",
+      "bps": "https://raw.githubusercontent.com/blankedblaze-a11y/Borealis-Catalog/main/net.bps",
+      "bps_sha256": "88e22fce028bf4c0e008e731136f1b50838dc77f7d70dee18bf5acb20cc689f7",
+      "result_sha256": "f2e6cc598879e3a0ff4a133a3bd1937922912530fe8d5b328042d589785e5d83"
+    }
+  ],
+  "plugins": [],
+  "base_sha256": "5781645f7abfb8b135e1244ea16b39387cc865d79a4090f8feb2f71cf7ef6e85"
+}
